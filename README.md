@@ -341,26 +341,26 @@ I'm always interested in collaborating on interesting projects or discussing tec
 
 **Today's Theme:**
 <!-- DAILY_THEME -->
-**Synthwave**
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=27,30,2&height=4&section=header" width="60%"/>
+**One Dark**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=22,24,26&height=4&section=header" width="60%"/>
 <!-- /DAILY_THEME -->
 
 ---
 
 📅 **This Day in History:**
 <!-- THIS_DAY_IN_HISTORY -->
-**2017**: The Thomas Fire starts near Santa Paula in California. It eventually became the largest wildfire in modern California history to date after burning 1,...
+**2013**: Militants attack a Defense Ministry compound in Sanaa, Yemen, killing at least 56 people and injuring 200 others.
 <!-- /THIS_DAY_IN_HISTORY -->
 
 ---
 
 📝 **README Stats:**
 <!-- README_STATS -->
-![Words](https://img.shields.io/badge/Words-809-blue?style=flat-square)
+![Words](https://img.shields.io/badge/Words-804-blue?style=flat-square)
 ![Lines](https://img.shields.io/badge/Lines-378-green?style=flat-square)
 <!-- /README_STATS -->
 
-🕐 **Last Updated:** <!-- LAST_UPDATED -->December 04, 2026 at 00:45 UTC<!-- /LAST_UPDATED -->
+🕐 **Last Updated:** <!-- LAST_UPDATED -->December 05, 2026 at 07:11 UTC<!-- /LAST_UPDATED -->
 
 </div>
 
